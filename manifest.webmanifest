@@ -1,1 +1,32 @@
-{"name":"PantryPilot","short_name":"PantryPilot","start_url":"./PantryPilot-2.4.html","display":"standalone","background_color":"#f5f6ef","theme_color":"#214e3d","icons":[]}
+{
+  "name": "PantryPilot",
+  "short_name": "PantryPilot",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6ef",
+  "theme_color": "#214e3d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": {
+      "title": "recipeTitle",
+      "text": "recipeText",
+      "url": "recipeUrl"
+    }
+  }
+}
